@@ -2,7 +2,7 @@
 
 [Baixar o executável final](https://github.com/nouzert1/NouzOmnitrixz-Download/releases/latest/download/NouzOmnitrix.exe)
 
-O repositório publica apenas o executável final na aba [Releases](https://github.com/nouzert1/NouzOmnitrixz-Download/releases). Não contém o código-fonte.
+O repositório publica o executável final e as licenças das dependências na aba [Releases](https://github.com/nouzert1/NouzOmnitrixz-Download/releases). Não contém o código-fonte.
 
 ## Como usar
 
@@ -23,6 +23,12 @@ O repositório publica apenas o executável final na aba [Releases](https://gith
 
 `INSERT` controla o painel; `HOME` controla o ESP de forma independente.
 
-## Validade
+## Raio ocular e chams externos
 
-Este executável expira automaticamente 7 dias após ser gerado.
+A versão de 19/12/2026 foi testada no treino do CS2, build **14202**.
+Com o ESP ligado, abra **Ajustes → Jogador** e marque **raio ocular** e
+**chams externo**. O raio tem 1 m e indica a direção do olhar. A malha aparece
+nos adversários. Em uma instalação nova, os módulos começam desligados.
+
+Se o jogo mudar de build, procure uma versão compatível em
+[Releases](https://github.com/nouzert1/NouzOmnitrixz-Download/releases).
